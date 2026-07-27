@@ -8,12 +8,12 @@ The complete record—including experiments, limitations, and work still in prog
 
 | Project | What it is | Explore |
 | --- | --- | --- |
+| **Neural Firmware Arithmetic** | An experiment in embedding deterministic arithmetic circuits inside a small language model's activation pathways. | [Code and results](https://github.com/Aperturesurvivor/neural-firmware-arithmetic) |
 | **Universe Screen** | A native macOS and Metal interface that represents projects as worlds and live coding agents as spacecraft moving through them. | [Code](https://github.com/Aperturesurvivor/universe-screen) · [Article](https://josiahwilson.me/projects/universe-screen/) |
-| **OpenWaterTowers** | An open civic atlas for documenting water towers and public water-storage landmarks with sources and provenance attached. | [Code](https://github.com/Aperturesurvivor/OpenWaterTowers) · [Article](https://josiahwilson.me/projects/open-water-towers/) |
-| **Genomic Evidence Orchestration** | A deterministic-first research program for carrying raw genetic data as far as reliable public evidence allows before expert interpretation begins. | [Runner](https://github.com/Aperturesurvivor/genome-model-runner) · [Registry](https://github.com/Aperturesurvivor/genome-model-registry) · [Article](https://josiahwilson.me/projects/genomic-evidence-orchestration/) |
 | **Open Learning Atlas** | An open map of mathematical knowledge and capability designed for learners, educators, and AI tutors. | [Code](https://github.com/Aperturesurvivor/open-learning-atlas) · [Article](https://josiahwilson.me/projects/open-learning-atlas/) |
-| **OpenFilter Lab** | A portable, offline prototype for attaching transparent filtering decisions to media without surrendering playback or annotation to a platform. | [Code](https://github.com/Aperturesurvivor/openfilter-lab) · [Article](https://josiahwilson.me/projects/openfilter-lab/) |
-| **North Idaho Wildlife Bottlenecks** | An evidence-first analysis of wildlife–vehicle conflict and potential mitigation sites in North Idaho. | [Code and research](https://github.com/Aperturesurvivor/north-idaho-wildlife-bottlenecks) · [Article](https://josiahwilson.me/projects/north-idaho-wildlife-bottlenecks/) |
+| **Western Magnet Supply Chain** | A facility-level map of the Western NdFeB magnet supply chain, with an evidence-backed capacity register across 20 process stages. | [Code and research](https://github.com/Aperturesurvivor/western-magnet-supply-chain) · [Article](https://josiahwilson.me/projects/western-magnet-supply-chain/) |
+| **CostClaw** | A local OpenClaw plugin for cache-aware LLM usage and cost telemetry, with a private on-device dashboard. | [Code](https://github.com/Aperturesurvivor/costclaw-telemetry) · [Article](https://josiahwilson.me/projects/costclaw/) |
+| **OpenWaterTowers** | An open civic atlas for documenting water towers and public water-storage landmarks with sources and provenance attached. | [Code](https://github.com/Aperturesurvivor/OpenWaterTowers) · [Article](https://josiahwilson.me/projects/open-water-towers/) |
 
 ## How I work
 
