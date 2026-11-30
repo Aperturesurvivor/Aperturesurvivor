@@ -1,0 +1,30 @@
+# Handoff: GitHub profile README
+
+This repo is the GitHub profile README for github.com/Aperturesurvivor. GitHub shows `README.md` at the top of the profile page.
+
+## Purpose
+
+The profile is aimed at hiring managers for AI roles (implementation, automation, agent engineering, applied research). It should show the strongest verifiable AI work within about ten seconds of reading.
+
+## Rules for editing
+
+- Every change is its own small PR. Update this file in the same PR.
+- Public repo: no personal details beyond the name, the Coeur d'Alene area, the portfolio site and the contact address already shown.
+- Only claim what a linked repo or live page shows. No customer, user or revenue numbers. No model benchmark scores unless they have been independently re-verified.
+- Do not link private repos (for example, Dripstone's code is private, so link the live site and the write-up instead).
+- Check every link and the rendering at phone and desktop widths before merging.
+
+## Current state (Nov 30, 2026)
+
+- README rewritten around a one-line pitch, what roles he is open to, then Shipped, AI research, Tools for working with agents, and stack.
+- Removed the old link to a Universe Screen article on the portfolio site, which no longer loads.
+- Sources used for claims: each linked repo's README, playdripstone.com, the project pages on josiahwilson.me, and the App Store links listed on those pages.
+
+## Things only the owner can change (GitHub settings, not this repo)
+
+Bio, avatar, pinned repositories, status, social links and the other profile fields. The suggested bio and pin order from this refresh were sent to him in chat.
+
+## Ideas not done
+
+- Light/dark screenshots (using `<picture>` with `prefers-color-scheme`) for Dripstone or Universe Screen, if they can be shown without personal data.
+- A link to a public Dripstone code sample, if part of that repo is ever made public.

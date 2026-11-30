@@ -1,38 +1,33 @@
 # Josiah Wilson
 
-I build systems that make complicated information easier to understand, inspect, and act on. My work moves between software, AI-assisted research, civic data, education, hardware, and the occasional project that exists because the joke was too specific not to build.
+**I build and ship AI products by directing coding agents, and I verify the work before anyone relies on it.**
 
-The complete record—including experiments, limitations, and work still in progress—lives at **[josiahwilson.me](https://josiahwilson.me)**.
+Open to AI roles in implementation, automation, agent engineering and applied research: full-time, part-time or contract, remote or in the Coeur d’Alene, Idaho area.
 
-## Selected work
+[Portfolio](https://josiahwilson.me) · [How I work with agents](https://josiahwilson.me/how-i-work/) · [contact@josiahwilson.me](mailto:contact@josiahwilson.me)
 
-| Project | What it is | Explore |
-| --- | --- | --- |
-| **Neural Firmware Arithmetic** | An experiment in embedding deterministic arithmetic circuits inside a small language model's activation pathways. | [Code and results](https://github.com/Aperturesurvivor/neural-firmware-arithmetic) |
-| **Universe Screen** | A native macOS and Metal interface that represents projects as worlds and live coding agents as spacecraft moving through them. | [Code](https://github.com/Aperturesurvivor/universe-screen) · [Article](https://josiahwilson.me/projects/universe-screen/) |
-| **Open Learning Atlas** | An open map of mathematical knowledge and capability designed for learners, educators, and AI tutors. | [Code](https://github.com/Aperturesurvivor/open-learning-atlas) · [Article](https://josiahwilson.me/projects/open-learning-atlas/) |
-| **Western Magnet Supply Chain** | A facility-level map of the Western NdFeB magnet supply chain, with an evidence-backed capacity register across 20 process stages. | [Code and research](https://github.com/Aperturesurvivor/western-magnet-supply-chain) · [Article](https://josiahwilson.me/projects/western-magnet-supply-chain/) |
-| **CostClaw** | A local OpenClaw plugin for cache-aware LLM usage and cost telemetry, with a private on-device dashboard. | [Code](https://github.com/Aperturesurvivor/costclaw-telemetry) · [Article](https://josiahwilson.me/projects/costclaw/) |
-| **OpenWaterTowers** | An open civic atlas for documenting water towers and public water-storage landmarks with sources and provenance attached. | [Code](https://github.com/Aperturesurvivor/OpenWaterTowers) · [Article](https://josiahwilson.me/projects/open-water-towers/) |
+## Shipped
 
-## How I work
+- **[Dripstone](https://playdripstone.com)**: Minecraft server hosting you run by chatting with Terra, an AI assistant that acts only through an allowlist of tools and asks before destructive steps. Built and launched in 2026, now in soft launch. [Write-up](https://josiahwilson.me/projects/dripstone/)
+- **[Mastbound](https://github.com/Aperturesurvivor/mastbound)**: a free, open-source website blocker for macOS. Signed with a Developer ID, notarized by Apple and tested in macOS virtual machines.
+- **iOS apps on the App Store**: [Glutamate Guard](https://apps.apple.com/us/app/glutamate-guard/id6761552140), an offline ingredient-label scanner, and [Clean Slate Focus](https://apps.apple.com/us/app/clean-slate-focus/id6755013449), a minimal focus timer.
+- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public government payment records for unusual billing and assemble the evidence for a human to review.
 
-Most of my projects begin with a concrete frustration, an unanswered question, or a system whose important relationships are difficult to see. I try to make the problem observable, build a useful artifact, and preserve enough evidence to distinguish what was intended from what actually happened.
+## AI research
 
-AI agents are often part of the implementation team. I use them heavily for engineering, research, and iteration while keeping human judgment responsible for direction, constraints, review, and publication. The project articles document that collaboration directly instead of presenting agent-assisted work as if it appeared fully formed.
+Independent and not peer reviewed. Each repo reports what failed as well as what worked.
 
-I am especially interested in:
+- **[Neural Firmware Arithmetic](https://github.com/Aperturesurvivor/neural-firmware-arithmetic)**: installs exact, deterministic arithmetic inside the activation pathways of frozen small language models.
+- **[Open Latent Interfaces](https://github.com/Aperturesurvivor/open-latent-interfaces)**: finds and causally tests native interfaces inside frozen language models, using probes and residual-stream interventions.
+- **[Exact Storage, Inexact Recall](https://github.com/Aperturesurvivor/tiered-kv-cache-research)**: a [manuscript](https://github.com/Aperturesurvivor/tiered-kv-cache-research/blob/main/paper/manuscript.pdf) on tiered key-value caching. It found memory savings, but sparse retrieval missed the joint quality and latency goal.
 
-- human-owned tools and durable personal context;
-- interfaces that make complex systems legible;
-- deterministic infrastructure around uncertain AI or expert work;
-- open civic, scientific, and educational resources;
-- the meeting point between software and the physical world.
+## Tools for working with agents
 
-## Elsewhere
+- **[Universe Screen](https://github.com/Aperturesurvivor/universe-screen)**: a native macOS and Metal app that shows live Codex agents as spacecraft moving through your real project folders.
+- **[CostClaw](https://github.com/Aperturesurvivor/costclaw-telemetry)**: local, cache-aware LLM usage and cost telemetry for OpenClaw, with tests and CI. No longer maintained.
 
-- **Portfolio and public lab:** [josiahwilson.me](https://josiahwilson.me)
-- **Project compendium:** [josiahwilson.me/projects](https://josiahwilson.me/projects/)
-- **Email:** [contact@josiahwilson.me](mailto:contact@josiahwilson.me)
+## What I work with
 
-I am based in the Coeur d’Alene, Idaho area and am open to thoughtful collaborations, paid work, employment opportunities, and interesting problems worth investigating.
+Claude Code and OpenAI Codex daily, multi-agent orchestration, evaluation design and reviewing agent-written code. Python, PyTorch and Hugging Face models; Swift, SwiftUI and Metal; TypeScript and Node. GitHub Actions, Docker, Vercel and Cloudflare.
+
+Also on GitHub: [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
