@@ -17,12 +17,17 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 ## Current state (Nov 30, 2026)
 
 - README rewritten around a one-line pitch, what roles he is open to, then Shipped, AI research, Tools for working with agents, and stack.
+- Left out Mastbound (its content is personal to a job-search profile) and Murphy's CountDown (names an employer).
 - Removed the old link to a Universe Screen article on the portfolio site, which no longer loads.
 - Sources used for claims: each linked repo's README, playdripstone.com, the project pages on josiahwilson.me, and the App Store links listed on those pages.
 
 ## Things only the owner can change (GitHub settings, not this repo)
 
 Bio, avatar, pinned repositories, status, social links and the other profile fields. The suggested bio and pin order from this refresh were sent to him in chat.
+
+## Not confirmed
+
+- That contact@josiahwilson.me receives mail. The portfolio site lists a different address.
 
 ## Ideas not done
 
