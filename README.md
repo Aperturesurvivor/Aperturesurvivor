@@ -9,6 +9,8 @@ Open to AI roles in implementation, automation, agent engineering and applied re
 ## Shipped
 
 - **[Dripstone](https://playdripstone.com)**: Minecraft server hosting you run by chatting with Terra, an AI assistant that acts only through an allowlist of tools and asks before destructive steps. Built and launched in 2026 (soft launch). [Write-up](https://josiahwilson.me/projects/dripstone/)
+- **Vector** (unreleased alpha): a Mac mod manager for Kerbal Space Program with an optional AI agent that searches the mod catalog and proposes installs and removals. Vector checks each change and applies it under the permission mode the user picks, with recovery points. Its installer is signed with a Developer ID and notarized by Apple.
+- **[CraftStack AI](https://craftstack-ai.vercel.app)**: a directory of AI tools for Minecraft server owners, maintained by scheduled AI agent routines that check listings and improve the site, and record what each run changed in an ops log.
 - **iOS apps on the App Store**: [Glutamate Guard](https://apps.apple.com/us/app/glutamate-guard/id6761552140), an offline ingredient-label scanner, and [Clean Slate Focus](https://apps.apple.com/us/app/clean-slate-focus/id6755013449), a minimal focus timer.
 - **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public government payment records for unusual billing and assemble the evidence for a human to review.
 

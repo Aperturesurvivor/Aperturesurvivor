@@ -21,6 +21,11 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 - Removed the old link to a Universe Screen article on the portfolio site, which no longer loads.
 - Sources used for claims: each linked repo's README, playdripstone.com, the project pages on josiahwilson.me, and the App Store links listed on those pages.
 
+## Dec 6, 2026
+
+- Added Vector and CraftStack AI to Shipped, to match the Dec 3 resume. Vector's repo is private, so it has no link. Claims checked against each repo's README and ops log and the live CraftStack site.
+- Left out Idaho Bid Brief (not an AI project) and AIRFRAME (code not on GitHub, still in progress).
+
 ## Things only the owner can change (GitHub settings, not this repo)
 
 Bio, avatar, pinned repositories, status, social links and the other profile fields. The suggested bio and pin order from this refresh were sent to him in chat.
