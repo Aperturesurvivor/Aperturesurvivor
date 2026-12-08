@@ -24,7 +24,8 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 ## Dec 6, 2026
 
 - Added Vector and CraftStack AI to Shipped, to match the Dec 3 resume. Vector's repo is private, so it has no link. Claims checked against each repo's README and ops log and the live CraftStack site.
-- Left out Idaho Bid Brief (not an AI project) and AIRFRAME (code not on GitHub, still in progress).
+- Left out Idaho Bid Brief (not an AI project) and AIRFRAME (its repo is private and the game is still in progress).
+- Dec 8: checked again. The resume files are unchanged since Dec 3 and main has not moved, so this update still matches.
 
 ## Things only the owner can change (GitHub settings, not this repo)
 
