@@ -6,6 +6,13 @@ Open to AI roles in implementation, automation, agent engineering and applied re
 
 [Portfolio](https://josiahwilson.me/projects/) · [How I work with agents](https://josiahwilson.me/how-i-work/) · [Contact](https://josiahwilson.me/about/#contact)
 
+<p>
+  <a href="https://josiahwilson.me/starship-tracker/"><img src="assets/starship-tracker.jpg" width="49%" alt="Starship flight tracker: the full stack lifting off the pad at T+5 seconds, with altitude, speed and a ground-track map on screen"></a>
+  <a href="https://cda-sail.vercel.app"><img src="assets/cda-sail.jpg" width="49%" alt="Lake Coeur d'Alene sailing scene: a sailboat at sunset with the resort and town behind it"></a>
+</p>
+
+<sub>Two of my browser projects, as they run: a [Starship flight tracker](https://github.com/Aperturesurvivor/starship-tracker) that follows a launch in 3D, and a [sailing scene on Lake Coeur d’Alene](https://github.com/Aperturesurvivor/cda-sail) built from public survey data with simulated waves.</sub>
+
 ## Shipped
 
 - **[Dripstone](https://playdripstone.com)**: Minecraft server hosting you run by chatting with Terra, an AI assistant that acts only through an allowlist of tools and asks before destructive steps. Built and launched in 2026 (soft launch). [Write-up](https://josiahwilson.me/projects/dripstone/)
@@ -26,10 +33,13 @@ Independent and not peer reviewed. Each repo reports what failed as well as what
 ## Tools for working with agents
 
 - **[Universe Screen](https://github.com/Aperturesurvivor/universe-screen)**: a native macOS and Metal app that shows live Codex agents as spacecraft moving through your real project folders.
+
+  <img src="assets/universe-screen.webp" width="100%" alt="Universe Screen: project folders as planets around a star, with live coding agents as small ships moving between them">
+
 - **[CostClaw](https://github.com/Aperturesurvivor/costclaw-telemetry)**: local, cache-aware LLM usage and cost telemetry for OpenClaw, with tests and CI. No longer maintained.
 
 ## What I work with
 
 Directing Claude Code and OpenAI Codex, and reviewing and testing what they write. Python, PyTorch and Hugging Face models; Swift, SwiftUI and Metal; TypeScript, Node and three.js; GitHub Actions CI and Vercel.
 
-Also on GitHub: [Starship flight tracker](https://github.com/Aperturesurvivor/starship-tracker) (a 3D launch viewer in the browser), [Lake Coeur d’Alene sailing scene](https://github.com/Aperturesurvivor/cda-sail) (built from public survey data, with simulated waves), [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
+Also on GitHub: [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
