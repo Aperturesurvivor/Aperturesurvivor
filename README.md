@@ -9,11 +9,11 @@ Open to AI roles in implementation, automation, agent engineering and applied re
 ## Shipped
 
 - **[Dripstone](https://playdripstone.com)**: Minecraft server hosting you run by chatting with Terra, an AI assistant that acts only through an allowlist of tools and asks before destructive steps. Built and launched in 2026 (soft launch). [Write-up](https://josiahwilson.me/projects/dripstone/)
-- **[Vector](https://github.com/Aperturesurvivor/kerbal-manager)** (open source alpha): a Mac app for Kerbal Space Program that keeps each install in its own profile and manages mods through CKAN. Its optional AI agent only proposes changes. Vector applies them under the approval mode the user picks, after saving a recovery point. The installer is signed with a Developer ID and notarized by Apple. [Download](https://aperturesurvivor.github.io/kerbal-manager/)
-- **[CraftStack AI](https://craftstack-ai.vercel.app)**: a directory of AI tools for Minecraft server owners, maintained by scheduled AI agent routines that check listings and improve the site, and record what each run changed in an ops log.
+- **[Vector](https://github.com/Aperturesurvivor/kerbal-manager)** (open source alpha): a Mac app for Kerbal Space Program that keeps each install in its own profile and manages mods through CKAN. Its optional AI agent has no direct apply tool: it proposes changes, and Vector applies them under the approval mode the user picks (from asking every time to automatic), after saving a recovery point. The installer is signed with a Developer ID and notarized by Apple. [Download](https://aperturesurvivor.github.io/kerbal-manager/)
+- **[CraftStack AI](https://craftstack-ai.vercel.app)**: a directory of AI tools for Minecraft server owners, run by a Grok Bot agent that ships a site improvement every two days. [Write-up](https://josiahwilson.me/projects/craftstack-ai/)
 - **[Orphanware Recovery](https://josiahwilson.me/projects/orphanware-recovery/)**: a service that recovers maintainable source code for old software whose maker and source are gone. AI agents rewrite decompiler output into clean source, and each rebuild is tested against the original program across many inputs.
 - **iOS apps on the App Store**: [Glutamate Guard](https://apps.apple.com/us/app/glutamate-guard/id6761552140), an offline ingredient-label scanner, and [Clean Slate Focus](https://apps.apple.com/us/app/clean-slate-focus/id6755013449), a minimal focus timer.
-- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public government payment records for unusual billing and assemble the evidence for a human to review.
+- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public Medicare payment records for unusual billing and file evidence packages as tips with federal fraud-reporting channels, where investigators decide what is real.
 
 ## AI research
 
