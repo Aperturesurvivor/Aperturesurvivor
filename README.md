@@ -1,10 +1,10 @@
 # Josiah Wilson
 
+**I build and ship AI products by directing coding agents, and I verify the work before anyone relies on it.**
+
 <img src="assets/universe-screen.webp" width="100%" alt="Universe Screen: project folders as planets around a star, with live coding agents as small ships moving between them">
 
 <sub>[Universe Screen](https://github.com/Aperturesurvivor/universe-screen), my macOS app, running: each planet is a project folder, and each small ship is a live Codex agent working in it.</sub>
-
-**I build and ship AI products by directing coding agents, and I verify the work before anyone relies on it.**
 
 Open to AI roles in implementation, automation, agent engineering and applied research: full-time, part-time or contract, remote or in the Coeur d’Alene, Idaho area.
 
