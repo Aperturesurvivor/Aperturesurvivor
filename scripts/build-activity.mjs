@@ -57,7 +57,7 @@ const THEMES = {
 function render(rows, theme) {
   const c = THEMES[theme];
   const W = 440, pad = 20, top = 56, rowH = 52;
-  const H = top + rows.length * rowH + 30;
+  const H = top + rows.length * rowH + 8;
   let body = "";
   rows.forEach((r, i) => {
     const y = top + i * rowH;
