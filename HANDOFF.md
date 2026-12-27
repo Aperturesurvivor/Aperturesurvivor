@@ -35,7 +35,7 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 - Portfolio link now points to the site's projects page, after the site redesign.
 - Added the public Starship flight tracker and Lake Coeur d'Alene sailing repos to the "Also on GitHub" line, and three.js to the tools line.
 - Still left out: Mastbound (public now, still personal for this profile), GPTripping (wrong fit for a job-search profile), Arboris/greensearch (README names another owner's repo), Tiny World (no README), and private repos (Local Bot, Idaho Bid Brief, AIRFRAME).
-- CraftStack AI's entry now claims only what its write-up says, since its repo and ops log are private. Erinyes now says the agents file tips and investigators decide, matching its write-up, and links the write-up.
+- CraftStack AI's entry now claims only what its write-up says, since its repo and ops log are private. Erinyes now says the agents score cases against written rules and file only the strongest as tips, matching its write-up, and links the write-up.
 - Suggested pins: kerbal-manager, neural-firmware-arithmetic, open-latent-interfaces, tiered-kv-cache-research, universe-screen, costclaw-telemetry.
 
 ## Things only the owner can change (GitHub settings, not this repo)

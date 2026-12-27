@@ -13,7 +13,7 @@ Open to AI roles in implementation, automation, agent engineering and applied re
 - **[CraftStack AI](https://craftstack-ai.vercel.app)**: a directory of AI tools for Minecraft server owners, run by a Grok Bot agent that ships a site improvement every two days. [Write-up](https://josiahwilson.me/projects/craftstack-ai/)
 - **[Orphanware Recovery](https://josiahwilson.me/projects/orphanware-recovery/)**: a service that recovers maintainable source code for old software whose maker and source are gone. AI agents rewrite decompiler output into clean source, and each rebuild is tested against the original program across many inputs.
 - **iOS apps on the App Store**: [Glutamate Guard](https://apps.apple.com/us/app/glutamate-guard/id6761552140), an offline ingredient-label scanner, and [Clean Slate Focus](https://apps.apple.com/us/app/clean-slate-focus/id6755013449), a minimal focus timer.
-- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public Medicare payment records for unusual billing and file evidence packages as tips with federal fraud-reporting channels, where investigators decide what is real.
+- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public Medicare payment data for unusual billing, score each case against written rules, and file only the strongest as tips through the agencies’ official channels.
 
 ## AI research
 
