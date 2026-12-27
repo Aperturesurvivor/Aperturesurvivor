@@ -9,7 +9,7 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 ## Rules for editing
 
 - Every change is its own small PR. Update this file in the same PR.
-- Public repo: no personal details beyond the name, the Coeur d'Alene area, the portfolio site and the contact address already shown.
+- Public repo: no personal details beyond the name, the Coeur d'Alene area, the portfolio site and its contact page.
 - Only claim what a linked repo or live page shows. No customer, user or revenue numbers. No model benchmark scores unless they have been independently re-verified.
 - Do not link private repos (for example, Dripstone's code is private, so link the live site and the write-up instead).
 - Check every link and the rendering at phone and desktop widths before merging.
@@ -27,13 +27,23 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 - Left out Idaho Bid Brief (not an AI project) and AIRFRAME (its repo is private and the game is still in progress).
 - Dec 8: checked again. The resume files are unchanged since Dec 3 and main has not moved, so this update still matches.
 
+## Dec 27, 2026
+
+- Vector's repo (kerbal-manager) is now public with an MIT alpha release, so its entry links the repo and its download page, and it joins the suggested pins in place of Open Learning Atlas.
+- Added Orphanware Recovery, matching the Dec 11 resume and its project page. Claims kept to the process, with no test counts.
+- Contact now links the portfolio site's contact section. contact@josiahwilson.me was never confirmed to receive mail, and the site lists a different address.
+- Portfolio link now points to the site's projects page, after the site redesign.
+- Added the public Starship flight tracker and Lake Coeur d’Alene sailing repos to the "Also on GitHub" line, and three.js to the tools line.
+- Still left out: Mastbound (public now, still personal for this profile), GPTripping (wrong fit for a job-search profile), Arboris/greensearch (README names another owner's repo), Tiny World (no README), and private repos (Local Bot, Idaho Bid Brief, AIRFRAME).
+- Suggested pins: kerbal-manager, neural-firmware-arithmetic, open-latent-interfaces, tiered-kv-cache-research, universe-screen, costclaw-telemetry.
+
 ## Things only the owner can change (GitHub settings, not this repo)
 
 Bio, avatar, pinned repositories, status, social links and the other profile fields. The suggested bio and pin order from this refresh were sent to him in chat.
 
 ## Not confirmed
 
-- That contact@josiahwilson.me receives mail. The portfolio site lists a different address.
+- Nothing open. (The old contact@josiahwilson.me address is no longer used here.)
 
 ## Ideas not done
 
