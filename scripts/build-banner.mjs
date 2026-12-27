@@ -26,7 +26,7 @@ function render(c) {
     pills += `<g><rect class="p" style="animation-delay:${(i * T / 4).toFixed(2)}s" x="${x}" y="${py}" width="${pw}" height="${ph}" rx="20"/>`;
     pills += `<text x="${x + pw / 2}" y="${py + 27}" class="s" text-anchor="middle">${s}</text></g>`;
   });
-  const travel = cx(3) - cx(0);
+  const travel = cx(3) - cx(0), step = cx(1) - cx(0);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
 <title id="t">${NAME}</title>
 <desc id="d">${NAME}. ${LINE}. How I work: ${STEPS.join(", then ")}.</desc>
@@ -38,9 +38,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 .s{font-size:21px;font-weight:600;fill:${c.text}}
 .p{fill:${c.pill};stroke:${c.border};stroke-width:1.5;animation:lit ${T}s ease-in-out infinite}
 .k{stroke:${c.border};stroke-width:2;stroke-dasharray:4 6}
-.m{fill:${c.accent};animation:go ${T}s ease-in-out infinite}
+.m{fill:${c.accent};animation:go ${T}s linear infinite}
 @keyframes lit{0%,24%{fill:${c.tint};stroke:${c.accent}}30%,100%{fill:${c.pill};stroke:${c.border}}}
-@keyframes go{0%{transform:translateX(0);opacity:1}75%{transform:translateX(${travel}px);opacity:1}85%,100%{transform:translateX(${travel}px);opacity:0}}
+@keyframes go{0%,6%{transform:translateX(0);opacity:1}25%,31%{transform:translateX(${step}px)}50%,56%{transform:translateX(${2 * step}px)}75%,92%{transform:translateX(${travel}px);opacity:1}100%{transform:translateX(${travel}px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.p,.m{animation:none}.m{opacity:0}}
 </style>
 <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="12" fill="${c.bg}" stroke="${c.border}" stroke-width="1.5"/>

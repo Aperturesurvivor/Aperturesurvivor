@@ -9,9 +9,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 .s{font-size:21px;font-weight:600;fill:#e6edf3}
 .p{fill:#161b22;stroke:#30363d;stroke-width:1.5;animation:lit 6s ease-in-out infinite}
 .k{stroke:#30363d;stroke-width:2;stroke-dasharray:4 6}
-.m{fill:#3fb950;animation:go 6s ease-in-out infinite}
+.m{fill:#3fb950;animation:go 6s linear infinite}
 @keyframes lit{0%,24%{fill:#0f2e1a;stroke:#3fb950}30%,100%{fill:#161b22;stroke:#30363d}}
-@keyframes go{0%{transform:translateX(0);opacity:1}75%{transform:translateX(462px);opacity:1}85%,100%{transform:translateX(462px);opacity:0}}
+@keyframes go{0%,6%{transform:translateX(0);opacity:1}25%,31%{transform:translateX(154px)}50%,56%{transform:translateX(308px)}75%,92%{transform:translateX(462px);opacity:1}100%{transform:translateX(462px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.p,.m{animation:none}.m{opacity:0}}
 </style>
 <rect x=".75" y=".75" width="638.5" height="208.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
