@@ -33,7 +33,7 @@ Independent and not peer reviewed. Each repo reports what failed as well as what
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" alt="The latest commit on each of my public projects, newest first. Rebuilt by a GitHub Action in this repo.">
+  <img src="assets/activity-light.svg" alt="Latest commits on five of my featured public repos, newest first, refreshed daily by a GitHub Action in this repo.">
 </picture>
 
 ## What I work with

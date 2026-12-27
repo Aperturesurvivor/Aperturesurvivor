@@ -5,8 +5,8 @@
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .n{font-size:44px;font-weight:700;fill:#1f2328;letter-spacing:-.5px}
-.l{font-size:17px;fill:#59636e}
-.s{font-size:19px;font-weight:600;fill:#1f2328}
+.l{font-size:19px;fill:#59636e}
+.s{font-size:21px;font-weight:600;fill:#1f2328}
 .p{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.5;animation:lit 6s ease-in-out infinite}
 .k{stroke:#d0d7de;stroke-width:2;stroke-dasharray:4 6}
 .m{fill:#1a7f37;animation:go 6s ease-in-out infinite}
@@ -19,6 +19,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <text x="24" y="70" class="n">Josiah Wilson</text>
 <text x="26" y="102" class="l">AI implementation · automation · agent engineering</text>
 <line class="k" x1="89" x2="551" y1="158" y2="158"/>
-<g><rect class="p" style="animation-delay:0.00s" x="24" y="138" width="130" height="40" rx="20"/><text x="89" y="164" class="s" text-anchor="middle">Direct</text></g><g><rect class="p" style="animation-delay:1.50s" x="178" y="138" width="130" height="40" rx="20"/><text x="243" y="164" class="s" text-anchor="middle">Build</text></g><g><rect class="p" style="animation-delay:3.00s" x="332" y="138" width="130" height="40" rx="20"/><text x="397" y="164" class="s" text-anchor="middle">Verify</text></g><g><rect class="p" style="animation-delay:4.50s" x="486" y="138" width="130" height="40" rx="20"/><text x="551" y="164" class="s" text-anchor="middle">Ship</text></g>
+<g><rect class="p" style="animation-delay:0.00s" x="24" y="138" width="130" height="40" rx="20"/><text x="89" y="165" class="s" text-anchor="middle">Direct</text></g><g><rect class="p" style="animation-delay:1.50s" x="178" y="138" width="130" height="40" rx="20"/><text x="243" y="165" class="s" text-anchor="middle">Build</text></g><g><rect class="p" style="animation-delay:3.00s" x="332" y="138" width="130" height="40" rx="20"/><text x="397" y="165" class="s" text-anchor="middle">Verify</text></g><g><rect class="p" style="animation-delay:4.50s" x="486" y="138" width="130" height="40" rx="20"/><text x="551" y="165" class="s" text-anchor="middle">Ship</text></g>
 <circle class="m" cx="89" cy="130" r="5"/>
 </svg>

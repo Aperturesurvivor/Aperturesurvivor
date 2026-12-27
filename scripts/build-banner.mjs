@@ -24,7 +24,7 @@ function render(c) {
   STEPS.forEach((s, i) => {
     const x = pad + i * (pw + gap);
     pills += `<g><rect class="p" style="animation-delay:${(i * T / 4).toFixed(2)}s" x="${x}" y="${py}" width="${pw}" height="${ph}" rx="20"/>`;
-    pills += `<text x="${x + pw / 2}" y="${py + 26}" class="s" text-anchor="middle">${s}</text></g>`;
+    pills += `<text x="${x + pw / 2}" y="${py + 27}" class="s" text-anchor="middle">${s}</text></g>`;
   });
   const travel = cx(3) - cx(0);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
@@ -34,8 +34,8 @@ function render(c) {
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .n{font-size:44px;font-weight:700;fill:${c.text};letter-spacing:-.5px}
-.l{font-size:17px;fill:${c.muted}}
-.s{font-size:19px;font-weight:600;fill:${c.text}}
+.l{font-size:19px;fill:${c.muted}}
+.s{font-size:21px;font-weight:600;fill:${c.text}}
 .p{fill:${c.pill};stroke:${c.border};stroke-width:1.5;animation:lit ${T}s ease-in-out infinite}
 .k{stroke:${c.border};stroke-width:2;stroke-dasharray:4 6}
 .m{fill:${c.accent};animation:go ${T}s ease-in-out infinite}
