@@ -25,11 +25,25 @@ Independent and not peer reviewed. Each repo reports what failed as well as what
 
 ## Tools for working with agents
 
-- **[Universe Screen](https://github.com/Aperturesurvivor/universe-screen)**: a native macOS and Metal app that shows live Codex agents as spacecraft moving through your real project folders.
+- **[Universe Screen](https://github.com/Aperturesurvivor/universe-screen)**: a native macOS and Metal prototype that shows live Codex agents as ships moving through your project folders.
+
+  <img src="assets/universe-screen.webp" width="480" alt="Universe Screen: project folders as planets around a star, with two live Codex agents as small ships moving between them">
+
+  <sub>Recorded on a demo workspace. The two ships are live Codex sessions.</sub>
+
 - **[CostClaw](https://github.com/Aperturesurvivor/costclaw-telemetry)**: local, cache-aware LLM usage and cost telemetry for OpenClaw, with tests and CI. No longer maintained.
 
 ## What I work with
 
 Directing Claude Code and OpenAI Codex, and reviewing and testing what they write. Python, PyTorch and Hugging Face models; Swift, SwiftUI and Metal; TypeScript, Node and three.js; GitHub Actions CI and Vercel.
 
-Also on GitHub: [Starship flight tracker](https://github.com/Aperturesurvivor/starship-tracker) (a 3D launch viewer in the browser), [Lake Coeur d’Alene sailing scene](https://github.com/Aperturesurvivor/cda-sail) (built from public survey data, with simulated waves), [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
+## Also built
+
+<p>
+  <a href="https://josiahwilson.me/starship-tracker/"><img src="assets/starship-tracker.jpg" width="49%" alt="Starship flight tracker: the full stack lifting off the pad at T+5 seconds, with altitude, speed and a ground-track map on screen"></a>
+  <a href="https://cda-sail.vercel.app"><img src="assets/cda-sail.jpg" width="49%" alt="Lake Coeur d'Alene sailing scene: a sailboat at sunset with the resort and town behind it"></a>
+</p>
+
+<sub>Left: a [Starship flight tracker](https://github.com/Aperturesurvivor/starship-tracker) that replays a launch in 3D in the browser (parts of each flight are estimated). Right: a [Lake Coeur d’Alene sailing scene](https://github.com/Aperturesurvivor/cda-sail) built from public terrain, tree and building data.</sub>
+
+Also on GitHub: [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
