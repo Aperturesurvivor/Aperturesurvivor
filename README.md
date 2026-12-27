@@ -4,13 +4,16 @@
 
 Open to AI roles in implementation, automation, agent engineering and applied research: full-time, part-time or contract, remote or in the Coeur d’Alene, Idaho area.
 
-[Portfolio](https://josiahwilson.me) · [How I work with agents](https://josiahwilson.me/how-i-work/) · [contact@josiahwilson.me](mailto:contact@josiahwilson.me)
+[Portfolio](https://josiahwilson.me/projects/) · [How I work with agents](https://josiahwilson.me/how-i-work/) · [Contact](https://josiahwilson.me/about/#contact)
 
 ## Shipped
 
 - **[Dripstone](https://playdripstone.com)**: Minecraft server hosting you run by chatting with Terra, an AI assistant that acts only through an allowlist of tools and asks before destructive steps. Built and launched in 2026 (soft launch). [Write-up](https://josiahwilson.me/projects/dripstone/)
+- **[Vector](https://github.com/Aperturesurvivor/kerbal-manager)** (open source alpha): a Mac app for Kerbal Space Program that keeps each install in its own profile and manages mods through CKAN. Its optional AI agent has no direct apply tool: it proposes changes, and Vector applies them under the approval mode the user picks (from asking every time to automatic), after saving a recovery point. The installer is signed with a Developer ID and notarized by Apple. [Download](https://aperturesurvivor.github.io/kerbal-manager/)
+- **[CraftStack AI](https://craftstack-ai.vercel.app)**: a directory of AI tools for Minecraft server owners, run by a Grok Bot agent that ships a site improvement every two days. [Write-up](https://josiahwilson.me/projects/craftstack-ai/)
+- **[Orphanware Recovery](https://josiahwilson.me/projects/orphanware-recovery/)**: a service that recovers maintainable source code for old software whose maker and source are gone. AI agents rewrite decompiler output into clean source, and each rebuild is tested against the original program across many inputs.
 - **iOS apps on the App Store**: [Glutamate Guard](https://apps.apple.com/us/app/glutamate-guard/id6761552140), an offline ingredient-label scanner, and [Clean Slate Focus](https://apps.apple.com/us/app/clean-slate-focus/id6755013449), a minimal focus timer.
-- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public government payment records for unusual billing and assemble the evidence for a human to review.
+- **[Erinyes](https://josiahwilson.me/projects/erinyes/)**: AI agents screen public Medicare payment data for unusual billing, score each case against written rules, and file only the strongest as tips through the agencies’ official channels.
 
 ## AI research
 
@@ -27,6 +30,6 @@ Independent and not peer reviewed. Each repo reports what failed as well as what
 
 ## What I work with
 
-Directing Claude Code and OpenAI Codex, and reviewing and testing what they write. Python, PyTorch and Hugging Face models; Swift, SwiftUI and Metal; TypeScript and Node; GitHub Actions CI and Vercel.
+Directing Claude Code and OpenAI Codex, and reviewing and testing what they write. Python, PyTorch and Hugging Face models; Swift, SwiftUI and Metal; TypeScript, Node and three.js; GitHub Actions CI and Vercel.
 
-Also on GitHub: [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
+Also on GitHub: [Starship flight tracker](https://github.com/Aperturesurvivor/starship-tracker) (a 3D launch viewer in the browser), [Lake Coeur d’Alene sailing scene](https://github.com/Aperturesurvivor/cda-sail) (built from public survey data, with simulated waves), [Open Learning Atlas](https://github.com/Aperturesurvivor/open-learning-atlas), [Western Magnet Supply Chain](https://github.com/Aperturesurvivor/western-magnet-supply-chain) and [OpenWaterTowers](https://github.com/Aperturesurvivor/OpenWaterTowers).
