@@ -1,4 +1,7 @@
-# Josiah Wilson
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Josiah Wilson. AI implementation, automation and agent engineering. How I work: direct, build, verify, ship.">
+</picture>
 
 **I build and ship AI products by directing coding agents, and I verify the work before anyone relies on it.**
 
@@ -27,6 +30,11 @@ Independent and not peer reviewed. Each repo reports what failed as well as what
 
 - **[Universe Screen](https://github.com/Aperturesurvivor/universe-screen)**: a native macOS and Metal app that shows live Codex agents as spacecraft moving through your real project folders.
 - **[CostClaw](https://github.com/Aperturesurvivor/costclaw-telemetry)**: local, cache-aware LLM usage and cost telemetry for OpenClaw, with tests and CI. No longer maintained.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="Latest commits on five of my featured public repos, newest first, refreshed daily by a GitHub Action in this repo.">
+</picture>
 
 ## What I work with
 

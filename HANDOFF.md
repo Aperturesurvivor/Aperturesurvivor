@@ -38,6 +38,15 @@ The profile is aimed at hiring managers for AI roles (implementation, automation
 - CraftStack AI's entry now claims only what its write-up says, since its repo and ops log are private. Erinyes now says the agents score cases against written rules and file only the strongest as tips, matching its write-up, and links the write-up.
 - Suggested pins: kerbal-manager, neural-firmware-arithmetic, open-latent-interfaces, tiered-kv-cache-research, universe-screen, costclaw-telemetry.
 
+## Dec 27, 2026 (later): visual round
+
+- The H1 is now an SVG banner (`assets/banner-*.svg`, light and dark through `<picture>`). It is static apart from a CSS loop that lights up Direct, Build, Verify and Ship in turn, and it stops for readers who ask for reduced motion. To change its words, edit `scripts/build-banner.mjs` and run `node scripts/build-banner.mjs`.
+- A "Latest commits" card (`assets/activity-*.svg`) sits above "What I work with". It lists the newest commit on each public repo in `scripts/featured.json`, newest first, five at most, with each commit's date (Pacific time) and subject. Subjects that mention hostnames, secrets, tokens, "private" and the like, or reverts and WIP commits, are skipped in favour of the next older commit.
+- `.github/workflows/activity.yml` rebuilds the card daily and on demand. It clones only the public repos in `featured.json`, without file contents, so it needs no API token and no third-party service. It commits the two SVGs only when they change. The job's only permission is `contents: write`, and checkout is pinned to a commit.
+- How it fails: a repo that can't be cloned is skipped with a warning. If fewer than three repos can be read, the job stops before writing, so the last good card stays up, and GitHub emails a failure notice. If `main` moves during a run, the push is rebased once and retried. GitHub turns off scheduled workflows in a repo with no activity for 60 days. Run it again from the Actions tab.
+- The card shows real commit subjects from public repos. A careless commit message in a featured repo will show on the profile, so remove a repo from `featured.json` if its history is not meant for the profile.
+- Each Shipped entry is one list line, so an entry can be reworded, moved or removed without touching the layout.
+
 ## Things only the owner can change (GitHub settings, not this repo)
 
 Bio, avatar, pinned repositories, status, social links and the other profile fields. The suggested bio and pin order from this refresh were sent to him in chat.
