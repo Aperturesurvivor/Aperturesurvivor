@@ -1,0 +1,35 @@
+name: Refresh activity card
+
+on:
+  schedule:
+    - cron: "17 13 * * *" # daily, 13:17 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: activity-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # only to commit the two activity SVGs back to this repo
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # The runner's preinstalled Node is enough: the script has no dependencies.
+      - name: Build the card from public repo history
+        run: node scripts/build-activity.mjs
+      - name: Commit only if the card changed
+        run: |
+          git add assets/activity-light.svg assets/activity-dark.svg
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh activity card"
+          git push

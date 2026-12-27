@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="210" viewBox="0 0 640 210" role="img" aria-labelledby="t d">
+<title id="t">Josiah Wilson</title>
+<desc id="d">Josiah Wilson. AI implementation · automation · agent engineering. How I work: Direct, then Build, then Verify, then Ship.</desc>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d8dee4"/></pattern></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.n{font-size:44px;font-weight:700;fill:#1f2328;letter-spacing:-.5px}
+.l{font-size:17px;fill:#59636e}
+.s{font-size:19px;font-weight:600;fill:#1f2328}
+.p{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.5;animation:lit 6s ease-in-out infinite}
+.k{stroke:#d0d7de;stroke-width:2;stroke-dasharray:4 6}
+.m{fill:#1a7f37;animation:go 6s ease-in-out infinite}
+@keyframes lit{0%,24%{fill:#dafbe1;stroke:#1a7f37}30%,100%{fill:#f6f8fa;stroke:#d0d7de}}
+@keyframes go{0%{transform:translateX(0);opacity:1}75%{transform:translateX(462px);opacity:1}85%,100%{transform:translateX(462px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.p,.m{animation:none}.m{opacity:0}}
+</style>
+<rect x=".75" y=".75" width="638.5" height="208.5" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="637" height="207" rx="11" fill="url(#g)" opacity=".7"/>
+<text x="24" y="70" class="n">Josiah Wilson</text>
+<text x="26" y="102" class="l">AI implementation · automation · agent engineering</text>
+<line class="k" x1="89" x2="551" y1="158" y2="158"/>
+<g><rect class="p" style="animation-delay:0.00s" x="24" y="138" width="130" height="40" rx="20"/><text x="89" y="164" class="s" text-anchor="middle">Direct</text></g><g><rect class="p" style="animation-delay:1.50s" x="178" y="138" width="130" height="40" rx="20"/><text x="243" y="164" class="s" text-anchor="middle">Build</text></g><g><rect class="p" style="animation-delay:3.00s" x="332" y="138" width="130" height="40" rx="20"/><text x="397" y="164" class="s" text-anchor="middle">Verify</text></g><g><rect class="p" style="animation-delay:4.50s" x="486" y="138" width="130" height="40" rx="20"/><text x="551" y="164" class="s" text-anchor="middle">Ship</text></g>
+<circle class="m" cx="89" cy="130" r="5"/>
+</svg>

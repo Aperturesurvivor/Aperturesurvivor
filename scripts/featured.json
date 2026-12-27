@@ -1,0 +1,13 @@
+{
+  "owner": "Aperturesurvivor",
+  "show": 5,
+  "repos": [
+    { "repo": "kerbal-manager", "label": "Vector" },
+    { "repo": "neural-firmware-arithmetic", "label": "Neural Firmware Arithmetic" },
+    { "repo": "open-latent-interfaces", "label": "Open Latent Interfaces" },
+    { "repo": "tiered-kv-cache-research", "label": "Exact Storage, Inexact Recall" },
+    { "repo": "universe-screen", "label": "Universe Screen" },
+    { "repo": "starship-tracker", "label": "Starship flight tracker" },
+    { "repo": "cda-sail", "label": "Lake Coeur d’Alene sailing" }
+  ]
+}
