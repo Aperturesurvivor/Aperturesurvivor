@@ -50,3 +50,12 @@ Bio, avatar, pinned repositories, status, social links and the other profile fie
 
 - Light/dark screenshots (using `<picture>` with `prefers-color-scheme`) for Dripstone or Universe Screen, if they can be shown without personal data.
 - A link to a public Dripstone code sample, if part of that repo is ever made public.
+
+## Dec 27, 2026 (later): README look, second try
+
+- The first visual direction (PR #5: animated pipeline banner, daily commits card and Action) was dropped. PR #5 is closed unmerged.
+- The second try uses only real captures from public repos: the Universe Screen screen recording (cropped animated WebP, 20 frames at 250 ms, from universe-screen/Portfolio/Media/live-agent-motion.mp4), the Starship tracker still (starship-tracker/shots/tracker.jpg) and the Lake Coeur d'Alene sailing still (cda-sail/media/sunset-chase.jpg).
+- Four layouts were rendered on GitHub and reviewed adversarially. Rejected: a full-width space hero (reads as generic wallpaper and pushes the contact links down) and hobby 3D stills above the fold.
+- Candidate: branch agent/readme-real-c (text-only top, clip at 480 px inside the Universe Screen entry, stills under "Also built"). Alternative: branch agent/readme-real-b2 (clip at 600 px right under the links).
+- Captions checked against the source repos: the clip is a curated demo workspace with two live Codex sessions (universe-screen CASE_STUDY.md); the Starship tracker estimates parts of each flight; the sailing scene uses USGS terrain, LiDAR trees and OpenStreetMap buildings.
+- Not merged yet; merge only once the look is approved. After merge, check the real profile page, whose column is narrower than the file view.
